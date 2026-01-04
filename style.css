@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #111;
+  color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: #121212;
+  position: relative;
+}
+
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.logo img {
+  height: 45px;
+}
+
+.menu-icon {
+  font-size: 30px;
+  color: #f5d27a;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #f5d27a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ================= HERO ================= */
+.hero {
+  height: 85vh;
+  background: linear-gradient(135deg, #1c1c1c, #3a3a3a);
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 52px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin: 15px 0 25px;
+}
+
+.hero button {
+  width: 200px;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #c9a24d, #f2d57e);
+  font-weight: bold;
+}
+
+/* ================= CATEGORIES ================= */
+.categories {
+  padding: 80px 40px;
+  background: #1a1a1a;
+  text-align: center;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.category-card {
+  padding: 40px;
+  border-radius: 16px;
+  font-weight: 600;
+  background: #eee;
+  color: #222;
+}
+
+/* CATEGORY COLORS */
+.interior { background:#eef4ff; }
+.exterior { background:#f0f7f4; }
+.waterproof { background:#eef6fb; }
+.primer { background:#f7f4ef; }
+.enamel { background:#fdf2f6; }
+.wood { background:#f4efe9; }
+
+/* ================= SHADES ================= */
+/* ================= SHADES SECTION ================= */
+.shades {
+  padding: 90px 20px;
+  background: #1a1a1a;
+}
+
+.shades h2 {
+  text-align: center;
+  font-size: 38px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.shades-desc {
+  text-align: center;
+  color: #cfcfcf;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  font-size: 17px;
+}
+
+.shade-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Shade Cards */
+.shade-card {
+  height: 130px;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-end;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+
+
+/* ================= CONTACT ================= */
+/* ================= CONTACT SECTION ================= */
+.contact {
+  padding: 90px 20px;
+  background: #1c1c1c;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 36px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.contact-desc {
+  color: #cccccc;
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+.contact-card {
+  background: #ffffff;
+  color: #222;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+.contact-card p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .category-grid,
+  .shade-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    background: #111;
+    border-radius: 14px;
+    flex-direction: column;
+    padding: 10px 0;
+    width: 200px;
+    opacity: 0;
+    transform: translateY(-15px);
+    pointer-events: none;
+    transition: all 0.35s ease;
+  }
+
+  .nav-links.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+@media (min-width: 769px) {
+  .menu-icon {
+    display: none;
+  }
+}
+/* ===== DESKTOP LAYOUT FIX ===== */
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+}
+
+/* logo */
+.logo img {
+  height: 45px;
+}
+
+/* desktop menu */
+@media (min-width: 769px) {
+  .menu-icon {
+    display: none;
+  }
+
+  .nav-links {
+    position: static;
+    display: flex;
+    gap: 28px;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+  }
+}
+
+/* mobile menu stays same */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px 20px;
+  }
+
+  .nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    width: 200px;
+    background: #111;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+    flex-direction: column;
+    padding: 10px 0;
+
+    opacity: 0;
+    transform: translateY(-15px);
+    pointer-events: none;
+    transition: all 0.35s ease;
+    z-index: 1000;
+  }
+
+  .nav-links.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}

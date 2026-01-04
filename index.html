@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Venkatswara Paints</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="nav-container">
+    <div class="nav-top">
+      <div class="logo">
+        <img src="png/logo.webp" alt="Asian Paints Logo" />
+      </div>
+
+      <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#categories">All Products</a>
+      <a href="#shades">Shades</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <h1>Bring Colors to Life</h1>
+  <p>Premium Interior & Exterior Paints for Every Space</p>
+  <button>Explore Products</button>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="categories" id="categories">
+  <h2>Our Product Categories</h2>
+  <p class="categories-desc">
+    Explore our wide range of premium paints and solutions.
+  </p>
+
+  <div class="category-grid">
+    <div class="category-card interior">Interior Paints</div>
+    <div class="category-card exterior">Exterior Paints</div>
+    <div class="category-card waterproof">Waterproofing</div>
+    <div class="category-card primer">Primers</div>
+    <div class="category-card enamel">Enamels</div>
+    <div class="category-card wood">Wood Finishes</div>
+  </div>
+</section>
+
+<!-- ================= SHADES ================= -->
+<section class="shades" id="shades">
+  <h2>Popular Shades</h2>
+  <p class="shades-desc">Hand-picked premium shades for modern spaces</p>
+
+  <div class="shade-grid">
+    <div class="shade-card" style="background:#f5f1eb;">Ivory Mist</div>
+    <div class="shade-card" style="background:#e3d5c4;">Sand Beige</div>
+    <div class="shade-card" style="background:#d1e8e2;">Ocean Breeze</div>
+    <div class="shade-card" style="background:#c7d3e3;">Sky Blue</div>
+    <div class="shade-card" style="background:#c9b7d6;">Lavender Grey</div>
+    <div class="shade-card" style="background:#d9c2b0;">Warm Mocha</div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p class="contact-desc">
+    We help you choose the perfect colors for your space.
+  </p>
+
+  <div class="contact-card">
+    <p><strong>Name:</strong> Keerthan</p>
+    <p><strong>Phone:</strong> +91 84383 28661</p>
+    <p><strong>Email:</strong> 8438328661w@gmail.com</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p>© 2026 Sri Venkatswara Paints. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  const menu = document.getElementById("navLinks");
+
+  function toggleMenu() {
+    menu.classList.toggle("show");
+  }
+
+  document.querySelectorAll("#navLinks a").forEach(link => {
+    link.addEventListener("click", () => {
+      menu.classList.remove("show");
+    });
+  });
+</script>
+
+
+
+</body>
+</html>
